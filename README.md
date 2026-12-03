@@ -80,7 +80,7 @@ Missing-value handling was applied selectively: fields that could not be reliabl
 - `Products.csv` — product source data
 - `Sales.csv` — sales source data
 - `Sales_Analytics_MySQL_Project_Report.pdf` — full project report
-- `sales_analytics_project.sql` — SQL code for data inspection, cleaning, validation, and analysis
+- `sales_analytics.sql` — SQL code for data inspection, cleaning, validation, and analysis
 
 ## Notes
 
